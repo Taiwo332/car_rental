@@ -1,0 +1,12 @@
+{
+    "name": "hp/cars_rental",
+    "autoload": {
+        "psr-4": {
+            "Hp\\CarsRental\\": "src/"
+        }
+    },
+    "require": {
+        "nesbot/carbon": "^3.11",
+        "cloudinary/cloudinary_php": "^3.1"
+    }
+}
